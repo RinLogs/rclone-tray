@@ -1,0 +1,19 @@
+[package]
+name = "rclone-tray"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.31"
+tray-icon = "0.21"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+raw-window-handle = "0.6"
+
+[build-dependencies]
+winres = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
